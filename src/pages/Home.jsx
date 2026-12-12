@@ -49,7 +49,7 @@ export default function Home() {
       </section>
 
       <section className="mx-auto mt-4 grid max-w-[1600px] gap-4 px-4 md:grid-cols-2 md:px-8">
-        <Banner to="/shop?cat=perfume&gender=men" image={siteImages.menBanner} title="My Pick" cta="Shop men" />
+        <Banner to="/shop?cat=bags" image={siteImages.menBanner} title="Carry it your way" cta="Shop bag" />
         <Banner to="/shop?cat=accessories" image={siteImages.womenBanner} title="Made for the everyday" cta="Shop accessories" />
       </section>
 

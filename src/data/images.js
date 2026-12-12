@@ -12,7 +12,7 @@ export const siteImages = {
   hero: '/images/perfume-hero-1.webp',
   heroBags: '/images/bag-hero-2.webp',
   heroTees: '/images/tees-hero-1.webp',
-  menBanner: '/images/products/ocean-vantage-1.webp',
+  menBanner: '/images/products/sling-bag-1.webp',
   womenBanner: '/images/products/bandana-1.webp',
   wideBanner: '/images/wide-banner-1.webp',
   heroMobile: '/images/hero-mobile-1.webp',
