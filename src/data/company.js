@@ -24,6 +24,8 @@ export const management = [
   { name: 'Daniel Tan', role: 'Operations & Logistics Manager', bio: 'Looks after stock, packing and courier partners so every order leaves on time.' },
   { name: 'Priya Nair', role: 'Head of Customer Care', bio: 'Leads the team that answers your messages, handles returns and makes sure you are happy.' },
   { name: 'Hafiz Ismail', role: 'Digital & Marketing Manager', bio: 'Runs the website, social media and online payments.' },
+  { name: 'Hafiz Ismail', role: 'Digital & Marketing Manager', bio: 'Runs the website, social media and online payments.' },
+  { name: 'Hafiz Ismail', role: 'Digital & Marketing Manager', bio: 'Runs the website, social media and online payments.' },
 ]
 
 // Employment: why work here + open positions (SAMPLE)
