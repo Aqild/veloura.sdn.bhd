@@ -17,10 +17,6 @@ export default function AdminTeam() {
           </div>
         ))}
       </div>
-      <div className="mt-8 max-w-2xl rounded-2xl bg-white p-6 text-sm text-neutral-700">
-        <p className="font-medium text-black">How to change an admin login</p>
-        <p className="mt-2">On Render open your service, go to <b>Environment</b>, and set <code>ADMIN2_EMAIL</code> / <code>ADMIN2_PASSWORD</code> (up to <code>ADMIN6_...</code>). Admin 1 uses <code>ADMIN_EMAIL</code> / <code>ADMIN_PASSWORD</code>. Save and the service restarts with the new logins.</p>
-      </div>
     </>
   )
 }
