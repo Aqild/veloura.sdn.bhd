@@ -1,0 +1,48 @@
+services:
+  - type: web
+    name: veloura-store
+    runtime: node
+    plan: starter            # a disk needs a paid plan; see README for the free option
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/products
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@veloura.com
+      - key: ADMIN_PASSWORD
+        sync: false           # admin 1 (owner): you type this in the Render dashboard
+      # Admins 2-6: Render makes a random password for each; read them in Dashboard > Environment.
+      - key: ADMIN2_EMAIL
+        value: admin2@veloura.com
+      - key: ADMIN2_PASSWORD
+        generateValue: true
+      - key: ADMIN3_EMAIL
+        value: admin3@veloura.com
+      - key: ADMIN3_PASSWORD
+        generateValue: true
+      - key: ADMIN4_EMAIL
+        value: admin4@veloura.com
+      - key: ADMIN4_PASSWORD
+        generateValue: true
+      - key: ADMIN5_EMAIL
+        value: admin5@veloura.com
+      - key: ADMIN5_PASSWORD
+        generateValue: true
+      - key: ADMIN6_EMAIL
+        value: admin6@veloura.com
+      - key: ADMIN6_PASSWORD
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false           # e.g. https://veloura-store.onrender.com
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: DB_PATH
+        value: /var/data/veloura.db
+    disk:
+      name: veloura-data
+      mountPath: /var/data
+      sizeGB: 1
